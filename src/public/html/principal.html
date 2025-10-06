@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Principal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/src/public/css/style.css">
+</head>
+<body>
+<header>
+  <div class="logo"><span class="verde">sinop</span><span class="cinza">meia bomba</span></div>
+  <nav>
+    <a href="/src/public/html/mensagens.html">Mensagens</a>
+    <a href="/src/public/html/mensagens.html">Corridas</a>
+  </nav>
+  <div class="login-area">
+    <a class="login" href="/src/public/html/login.html">Fazer login</a>
+    <a class="cadastro" href="/src/public/html/login.html">Cadastre-se</a>
+  </div>
+</header>
+
+<main class="page">
+  <div class="col card-form">
+    <h1 class="h1">Sinop Meia Bomba <span>o melhor da região</span></h1>
+
+    <form id="form-viagem">
+      <input id="origem" class="form-control" placeholder="Local de saída" autocomplete="off">
+      <input id="destino" class="form-control" placeholder="Local de chegada" autocomplete="off">
+      <input id="data" class="form-control" type="date">
+      <input id="hora" class="form-control" type="time">
+      <button class="btn-confirm" type="submit">Confirmar</button>
+    </form>
+
+    <div id="info" class="info"></div>
+  </div>
+
+  <div class="col">
+    <div id="map"></div>
+  </div>
+</main>
+
+<script src="https://maps.googleapis.com/maps/api/js?key=__MAPS_KEY__&libraries=places"></script>
+<script src="/src/public/js/script.js"></script>
+</body>
+</html>
