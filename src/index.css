@@ -1,0 +1,80 @@
+/* index.css */
+
+/* Resetando margens e padding, e aplicando box-sizing globalmente */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo global para o modo escuro */
+body {
+  background-color: #121212;  /* Cor de fundo escura */
+  color: #e0e0e0;  /* Texto claro */
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.3s, color 0.3s;  /* Transição suave para alternar entre modos */
+}
+
+/* Definindo o root para ocupar toda a altura da tela */
+#root {
+  height: 100vh;  /* Garantindo que o conteúdo ocupe toda a altura da tela */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Estilos para links */
+a {
+  text-decoration: none;
+  color: #81c784;  /* Cor de link em modo escuro */
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #66bb6a;  /* Cor do link ao passar o mouse */
+}
+
+/* Estilos globais para botões */
+button {
+  border: none;
+  cursor: pointer;
+  background-color: #333;
+  color: white;
+}
+
+button:hover {
+  background-color: #444;
+}
+
+button:focus {
+  outline: none;
+}
+
+/* Ajustando o fundo do footer para o modo escuro */
+footer {
+  background-color: #181818;
+  color: #e0e0e0;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Estilos de entrada de formulário no modo escuro */
+input,
+select,
+textarea {
+  background-color: #333;
+  color: #e0e0e0;
+  border: 1px solid #555;
+  padding: 12px;
+  border-radius: 8px;
+  width: 100%;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #81c784;
+}

@@ -1,0 +1,75 @@
+/* Registro.css */
+
+/* Contêiner do formulário de registro */
+.registro-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #121212;  /* Cor de fundo escura */
+  color: #e0e0e0;  /* Texto claro */
+}
+
+/* Estilos do formulário */
+.registro-form {
+  background-color: #1e1e1e;  /* Cor de fundo escura para o formulário */
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.registro-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #e0e0e0;  /* Texto claro */
+}
+
+.registro-form label {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  display: block;
+  color: #e0e0e0;  /* Texto claro */
+}
+
+.registro-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #555;
+  border-radius: 8px;
+  background-color: #333;  /* Cor de fundo escura */
+  color: #e0e0e0;  /* Texto claro */
+}
+
+.registro-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #008CFF;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.registro-form button:hover {
+  background-color: #0077cc;
+}
+
+.registro-form .link-to-login {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.registro-form .link-to-login a {
+  color: #81c784;
+  text-decoration: none;
+}
+
+.registro-form .link-to-login a:hover {
+  text-decoration: underline;
+}
