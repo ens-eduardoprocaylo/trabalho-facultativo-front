@@ -6,13 +6,13 @@
   justify-content: center;
   align-items: center;
   height: 100vh;
-  background-color: #121212;  /* Cor de fundo escura */
-  color: #e0e0e0;  /* Texto claro */
+  background-color: #121212;  
+  color: #e0e0e0;  
 }
 
-/* Estilos do formulário */
+/* Estilos do formulário de login */
 .login-form {
-  background-color: #1e1e1e;  /* Cor de fundo escura para o formulário */
+  background-color: #1e1e1e;  
   padding: 30px;
   border-radius: 8px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
@@ -24,7 +24,7 @@
   text-align: center;
   margin-bottom: 20px;
   font-size: 24px;
-  color: #e0e0e0;  /* Texto claro */
+  color: #e0e0e0;  
 }
 
 .login-form label {
@@ -32,7 +32,7 @@
   font-weight: bold;
   margin-bottom: 8px;
   display: block;
-  color: #e0e0e0;  /* Texto claro */
+  color: #e0e0e0;  
 }
 
 .login-form input {
@@ -41,15 +41,15 @@
   margin-bottom: 15px;
   border: 1px solid #555;
   border-radius: 8px;
-  background-color: #333;  /* Cor de fundo escura */
-  color: #e0e0e0;  /* Texto claro */
+  background-color: #333;  
+  color: #e0e0e0;  
 }
 
 .login-form button {
   width: 100%;
   padding: 12px;
   background-color: #008CFF;
-  color: #fff;
+  color: white;
   border: none;
   border-radius: 8px;
   cursor: pointer;
@@ -58,6 +58,22 @@
 
 .login-form button:hover {
   background-color: #0077cc;
+}
+
+/* Estilo do link "Esqueceu sua senha?" */
+.login-form .esqueci-senha {
+  background: none;
+  color: #81c784;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.login-form .esqueci-senha:hover {
+  text-decoration: underline;
+  color: #66bb6a;
 }
 
 .login-form .link-to-register {
@@ -72,4 +88,54 @@
 
 .login-form .link-to-register a:hover {
   text-decoration: underline;
+}
+
+/* Responsividade - Ajustes para dispositivos móveis */
+@media (max-width: 768px) {
+  .login-form {
+    padding: 20px;
+    width: 90%;
+    max-width: 100%;
+  }
+
+  .login-form h2 {
+    font-size: 20px;
+  }
+
+  .login-form input {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .login-form button {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .login-form .esqueci-senha {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-form {
+    padding: 15px;
+    width: 95%;
+  }
+
+  .login-form h2 {
+    font-size: 18px;
+  }
+
+  .login-form input {
+    font-size: 14px;
+  }
+
+  .login-form button {
+    font-size: 14px;
+  }
+
+  .login-form .esqueci-senha {
+    font-size: 12px;
+  }
 }

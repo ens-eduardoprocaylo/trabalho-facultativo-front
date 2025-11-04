@@ -11,17 +11,17 @@
 
 /* Estilo global para o modo escuro */
 body {
-  background-color: #121212;  /* Cor de fundo escura */
-  color: #e0e0e0;  /* Texto claro */
+  background-color: #121212; 
+  color: #e0e0e0;  
   font-family: Arial, sans-serif;
   margin: 0;
   padding: 0;
-  transition: background-color 0.3s, color 0.3s;  /* Transição suave para alternar entre modos */
+  transition: background-color 0.3s, color 0.3s;  
 }
 
 /* Definindo o root para ocupar toda a altura da tela */
 #root {
-  height: 100vh;  /* Garantindo que o conteúdo ocupe toda a altura da tela */
+  height: 100vh;  
   display: flex;
   flex-direction: column;
 }
@@ -29,12 +29,12 @@ body {
 /* Estilos para links */
 a {
   text-decoration: none;
-  color: #81c784;  /* Cor de link em modo escuro */
+  color: #81c784;  
 }
 
 a:hover {
   text-decoration: underline;
-  color: #66bb6a;  /* Cor do link ao passar o mouse */
+  color: #66bb6a;  
 }
 
 /* Estilos globais para botões */

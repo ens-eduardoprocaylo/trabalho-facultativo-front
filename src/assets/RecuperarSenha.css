@@ -1,0 +1,148 @@
+/* RecuperarSenha.css */
+
+/* Contêiner do formulário de recuperação de senha */
+.container-recuperacao {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #121212;  
+  color: #e0e0e0;  
+}
+
+/* Estilos do formulário de recuperação de senha */
+.form-recuperacao {
+  background-color: #1e1e1e;  
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.form-recuperacao h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #e0e0e0;  
+}
+
+.form-recuperacao label {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  display: block;
+  color: #e0e0e0;  
+}
+
+.form-recuperacao input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #555;
+  border-radius: 8px;
+  background-color: #333;  
+  color: #e0e0e0;  
+}
+
+.form-recuperacao button {
+  width: 100%;
+  padding: 12px;
+  background-color: #008CFF; 
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-bottom: 10px; 
+}
+
+.form-recuperacao button:hover {
+  background-color: #0077cc;
+}
+
+.form-recuperacao button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Estilo do link "Voltar para o Login" */
+.form-recuperacao .voltar-login {
+  background: none;
+  color: #81c784;  
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 10px;
+  text-decoration: none; 
+}
+
+.form-recuperacao .voltar-login:hover {
+  text-decoration: underline;  
+  color: #66bb6a;  
+}
+
+.mensagem {
+  margin-top: 15px;
+  font-size: 16px;
+  text-align: center;
+  color: #e0e0e0;  
+}
+
+.sucesso {
+  color: #81c784;  
+}
+
+.erro {
+  color: #dc3545;  
+}
+
+/* Responsividade - Ajustes para dispositivos móveis */
+@media (max-width: 768px) {
+  .form-recuperacao {
+    padding: 20px;
+    width: 90%;
+    max-width: 100%;
+  }
+
+  .form-recuperacao h2 {
+    font-size: 20px;
+  }
+
+  .form-recuperacao input {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .form-recuperacao button {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .form-recuperacao .voltar-login {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .form-recuperacao {
+    padding: 15px;
+    width: 95%;
+  }
+
+  .form-recuperacao h2 {
+    font-size: 18px;
+  }
+
+  .form-recuperacao input {
+    font-size: 14px;
+  }
+
+  .form-recuperacao button {
+    font-size: 14px;
+  }
+
+  .form-recuperacao .voltar-login {
+    font-size: 12px;
+  }
+}

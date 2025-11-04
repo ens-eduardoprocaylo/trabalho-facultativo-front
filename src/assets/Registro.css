@@ -6,13 +6,13 @@
   justify-content: center;
   align-items: center;
   height: 100vh;
-  background-color: #121212;  /* Cor de fundo escura */
-  color: #e0e0e0;  /* Texto claro */
+  background-color: #121212; 
+  color: #e0e0e0;  
 }
 
 /* Estilos do formulário */
 .registro-form {
-  background-color: #1e1e1e;  /* Cor de fundo escura para o formulário */
+  background-color: #1e1e1e;  
   padding: 30px;
   border-radius: 8px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
@@ -24,7 +24,7 @@
   text-align: center;
   margin-bottom: 20px;
   font-size: 24px;
-  color: #e0e0e0;  /* Texto claro */
+  color: #e0e0e0;  
 }
 
 .registro-form label {
@@ -32,7 +32,7 @@
   font-weight: bold;
   margin-bottom: 8px;
   display: block;
-  color: #e0e0e0;  /* Texto claro */
+  color: #e0e0e0;  
 }
 
 .registro-form input {
@@ -41,35 +41,94 @@
   margin-bottom: 15px;
   border: 1px solid #555;
   border-radius: 8px;
-  background-color: #333;  /* Cor de fundo escura */
-  color: #e0e0e0;  /* Texto claro */
+  background-color: #333;  
+  color: #e0e0e0;  
 }
 
 .registro-form button {
   width: 100%;
   padding: 12px;
-  background-color: #008CFF;
-  color: #fff;
+  background-color: #008CFF; 
+  color: white;
   border: none;
   border-radius: 8px;
   cursor: pointer;
   font-weight: bold;
+  margin-bottom: 10px; 
 }
 
 .registro-form button:hover {
   background-color: #0077cc;
 }
 
-.registro-form .link-to-login {
+.registro-form button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Estilo do link "Voltar para o Login" */
+.registro-form .voltar-login {
+  background: none;
+  color: #81c784;  
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
   text-align: center;
   margin-top: 10px;
+  text-decoration: none;  
 }
 
-.registro-form .link-to-login a {
-  color: #81c784;
-  text-decoration: none;
+.registro-form .voltar-login:hover {
+  text-decoration: underline;  
+  color: #66bb6a;  
 }
 
-.registro-form .link-to-login a:hover {
-  text-decoration: underline;
+/* Responsividade - Ajustes para dispositivos móveis */
+@media (max-width: 768px) {
+  .registro-form {
+    padding: 20px;
+    width: 90%;
+    max-width: 100%;
+  }
+
+  .registro-form h2 {
+    font-size: 20px;
+  }
+
+  .registro-form input {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .registro-form button {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .registro-form .voltar-login {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .registro-form {
+    padding: 15px;
+    width: 95%;
+  }
+
+  .registro-form h2 {
+    font-size: 18px;
+  }
+
+  .registro-form input {
+    font-size: 14px;
+  }
+
+  .registro-form button {
+    font-size: 14px;
+  }
+
+  .registro-form .voltar-login {
+    font-size: 12px;
+  }
 }

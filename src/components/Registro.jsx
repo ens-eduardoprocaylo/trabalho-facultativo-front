@@ -7,8 +7,21 @@ function Registro({ onCadastroSucesso, irParaLogin }) {
   const [senha, setSenha] = useState('');
   const [erroCadastro, setErroCadastro] = useState('');  // Estado para erro de cadastro
 
+  // Função para validar o formato do e-mail
+  const validarEmail = (email) => {
+    const regex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+    return regex.test(email);  // Retorna true se o e-mail for válido
+  };
+
   const handleCadastro = async (e) => {
     e.preventDefault();
+
+    // Verificação de formato do e-mail
+    if (!validarEmail(email)) {
+      setErroCadastro('O e-mail inserido é inválido.');
+      return;  // Impede o envio do formulário se o e-mail for inválido
+    }
+
     try {
       // Enviar os dados de cadastro para o backend
       const response = await fetch('http://localhost:5000/api/usuarios/registrar', {

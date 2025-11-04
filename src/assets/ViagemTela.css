@@ -1,123 +1,97 @@
-/* Container Principal */
+/* ViagemTela.css */
+
+/* Contêiner principal da tela de viagem */
 .viagem-container {
   display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
   height: 100vh;
-  background-color: #121212; /* Cor de fundo escura */
-  width: 100%;
-  overflow: hidden; /* Impede o conteúdo de sair da tela */
+  background-color: #f1f1f1;
 }
 
-/* Contêiner do Formulário */
+/* Contêiner do formulário */
 .form-container {
-  width: 350px; /* Ajuste de largura para o formulário */
-  padding: 20px;
-  color: white;
-  background-color: #2b2b2b; /* Fundo do formulário */
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start; /* Garante que o conteúdo fique no topo */
-  height: 100%; /* Certifique-se de que o formulário ocupe 100% da altura */
-  box-sizing: border-box;
-  overflow-y: auto; /* Permite a rolagem no formulário */
-}
-
-/* Título do Formulário */
-.form-container h2 {
-  margin-bottom: 20px;
-  font-size: 1.5rem;
-  color: #ffffff; /* Garantir que o título tenha cor branca */
-}
-
-/* Estilo do formulário */
-.viagem-form {
-  display: flex;
-  flex-direction: column;
-  width: 100%; /* Garante que o formulário ocupe toda a largura disponível */
-}
-
-/* Estilo dos inputs */
-.viagem-form input, .viagem-form select {
-  margin: 10px 0;
-  padding: 10px;
-  border: 1px solid #444;
-  border-radius: 5px;
-  background-color: #1a1a1a;
-  color: white;
-  font-size: 1rem;
-  transition: background-color 0.3s ease;
-  width: 100%; /* Ajusta a largura dos inputs para preencher */
-}
-
-/* Foco no input */
-.viagem-form input:focus, .viagem-form select:focus {
-  background-color: #333;
-  outline: none;
-  border-color: #0069d9;
-}
-
-/* Botão de pesquisa */
-.viagem-form button {
-  background-color: #0069d9;
-  color: white;
-  padding: 10px;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-  font-size: 1rem;
-  transition: background-color 0.3s ease;
-  margin-top: 10px;
-}
-
-/* Efeito hover no botão */
-.viagem-form button:hover {
-  background-color: #0056b3;
-}
-
-/* Contêiner do Mapa */
-.map-container {
-  width: calc(100% - 350px); /* Ajusta a largura do mapa, considerando a largura do formulário */
-  height: 100%;
-  position: relative;
-  background-color: #fff; /* Cor do fundo do mapa */
-}
-
-/* Para garantir que o mapa ocupe toda a tela */
-.leaflet-container {
-  height: 100%;
   width: 100%;
-  z-index: 0;
+  max-width: 400px;
+  padding: 20px;
+  background-color: #1e1e1e;  
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: #e0e0e0;
 }
 
-/* Carregamento */
-.loading {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  font-size: 1.5rem;
-  color: white;
+/* Estilos do título */
+.form-container h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #e0e0e0;
 }
 
-/* Responsividade para telas menores */
+/* Estilos do formulário */
+.viagem-form label {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  display: block;
+  color: #e0e0e0;
+}
+
+.viagem-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #555;
+  border-radius: 8px;
+  background-color: #333;
+  color: #e0e0e0;
+}
+
+/* Estilos do mapa */
+.map-container {
+  flex-grow: 1;
+  height: 100vh;
+}
+
+/* Responsividade - Ajustes para dispositivos móveis */
 @media (max-width: 768px) {
   .viagem-container {
-    flex-direction: column; /* Organizando a tela em coluna para telas menores */
+    flex-direction: column;
+    justify-content: center;
   }
 
   .form-container {
-    width: 100%;
-    margin-bottom: 20px; /* Espaçamento entre o formulário e o mapa */
+    width: 90%;
+    max-width: 100%;
+    padding: 15px;
   }
 
-  .map-container {
-    width: 100%;
-    height: 400px; /* Definindo uma altura fixa para o mapa em dispositivos menores */
+  .form-container h2 {
+    font-size: 20px;
+  }
+
+  .viagem-form input {
+    padding: 10px;
+    font-size: 14px;
   }
 }
 
-body {
-  font-family: 'Arial', sans-serif;
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+@media (max-width: 480px) {
+  .viagem-container {
+    flex-direction: column;
+  }
+
+  .form-container {
+    width: 95%;
+    max-width: 100%;
+    padding: 10px;
+  }
+
+  .form-container h2 {
+    font-size: 18px;
+  }
+
+  .viagem-form input {
+    padding: 8px;
+    font-size: 14px;
+  }
 }
